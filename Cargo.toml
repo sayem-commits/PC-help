@@ -1,0 +1,11 @@
+[package]
+name = "macsys-info"
+version = "0.1.0"
+edition = "2021"
+description = "A macOS-styled real-time PC System Information app written in pure Rust"
+license = "MIT"
+
+[dependencies]
+eframe = "0.28.1"
+egui = "0.28.1"
+sysinfo = "=0.30.12"
